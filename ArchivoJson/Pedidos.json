@@ -1,0 +1,38 @@
+[
+    {
+        "NumeroPedido": 1,
+        "Observacion": "papas",
+        "Cliente": {
+            "Nombre": "string",
+            "Direccion": "string",
+            "Telefono": "string",
+            "DatosReferencia": "string"
+        },
+        "EstadoPedido": 1,
+        "Cadete": null
+    },
+    {
+        "NumeroPedido": 2,
+        "Observacion": "pizza",
+        "Cliente": {
+            "Nombre": "string",
+            "Direccion": "string",
+            "Telefono": "string",
+            "DatosReferencia": "string"
+        },
+        "EstadoPedido": 1,
+        "Cadete": null
+    },
+    {
+        "NumeroPedido": 3,
+        "Observacion": "coca cola",
+        "Cliente": {
+            "Nombre": "string",
+            "Direccion": "string",
+            "Telefono": "string",
+            "DatosReferencia": "string"
+        },
+        "EstadoPedido": 1,
+        "Cadete": null
+    }
+]

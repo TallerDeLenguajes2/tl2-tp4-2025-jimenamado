@@ -1,0 +1,32 @@
+[
+  {
+    "IdCadete": 1,
+    "NombreCadete": "Rodolfo vega",
+    "DireccionCadete": "calle Santa fe 232, Tucuman",
+    "TelefonoCadete": "1233344"
+  },
+  {
+    "IdCadete": 2,
+    "NombreCadete": "Cristian Castro",
+    "DireccionCadete": "Buenos aires 233, Tucuman",
+    "TelefonoCadete": "41443432"
+  },
+  {
+    "IdCadete": 3,
+    "NombreCadete": "Jose Perez",
+    "DireccionCadete": "Garmendia 343, Tucuman",
+    "TelefonoCadete": "423423"
+  },
+  {
+    "IdCadete": 4,
+    "NombreCadete": "Matias Roldan",
+    "DireccionCadete": "Muñecas 456, Tucuman",
+    "TelefonoCadete": "24225242"
+  },
+  {
+    "IdCadete": 5,
+    "NombreCadete": "Alejandro Lopez",
+    "DireccionCadete": "Av. roca 2345, Tucuman",
+    "TelefonoCadete": "422223423"
+  }
+]
